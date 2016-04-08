@@ -33,7 +33,9 @@ Características:
 
 ###### MVC
 ###### Frontend:
+- Boostrap, angular MVC
 ###### Backend:
+Python, Django admin
 
 INTEGRANTES:
 Trujillo Mamani Roy Melvin
