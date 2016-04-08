@@ -27,3 +27,17 @@ Características:
 - permitir Reportes por Facultad
 - permitir Reportes por Ejes
 - Permitir Reportes por alumno
+
+
+5. ARQUITECTURA:
+
+###### MVC
+###### Frontend:
+###### Backend:
+
+INTEGRANTES:
+Trujillo Mamani Roy Melvin
+Choque Phocco Ruben
+Rojas Pari jhean
+Mamani Jordan Vidal
+Gonzales Mostajo David
