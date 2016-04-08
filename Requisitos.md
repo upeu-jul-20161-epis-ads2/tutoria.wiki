@@ -1,11 +1,11 @@
 
 1. Modulo Mantenimientos de ejes:
-Características:
+
 - Permitir agregar Ejes
 - Permitir  asignar los test para cada Eje
 
-2. Modelo Mantenimiento de Test por ejes:
-características:
+2. Modulo Mantenimiento de Test por ejes:
+
 
 - permitir agregar test
 - permitir ver test a evaluar
@@ -33,13 +33,13 @@ Características:
 
 ###### MVC
 ###### Frontend:
-- Boostrap, angular MVC
+Boostrap, angular MVC
 ###### Backend:
 Python, Django admin
 
 INTEGRANTES:
-Trujillo Mamani Roy Melvin
-Choque Phocco Ruben
-Rojas Pari jhean
-Mamani Jordan Vidal
-Gonzales Mostajo David
+- Trujillo Mamani Roy Melvin
+- Choque Phocco Ruben
+- Rojas Pari jhean
+- Mamani Jordan Vidal
+- Gonzales Mostajo David
